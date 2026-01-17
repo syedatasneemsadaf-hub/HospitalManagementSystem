@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patient Management - MediSys</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 font-sans">
+
+  <!-- Navbar -->
+  <nav class="bg-blue-700 p-4 shadow-lg">
+    <div class="max-w-7xl mx-auto flex justify-between items-center text-white">
+      <h1 class="text-2xl font-bold">MediSys</h1>
+      <div class="space-x-6">
+        <a href="main1.html" class="hover:underline">Home</a>
+        <a href="patient.html" class="font-semibold underline">Patients</a>
+        <a href="appoint.html" class="hover:underline">Appointments</a>
+        <a href="billing.html" class="hover:underline">Billing</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="bg-blue-100 py-16 text-center">
+    <h2 class="text-4xl font-bold text-blue-800">Patient Management</h2>
+    <p class="mt-4 text-lg text-gray-600">Track history, treatments, and improve care efficiency</p>
+  </section>
+<!--content-->
+<section class="max-w-6xl mx-auto p-8 grid md:grid-cols-2 gap-8">
+
+    <a href="myreports.php" class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition block">
+        <h3 class="text-xl font-semibold text-blue-700 mb-2">Digital Records</h3>
+        <p class="text-gray-600">
+            Maintain complete patient records with history, prescriptions, and lab results for accurate treatment.
+        </p>
+    </a>
+
+    <a href="myappointments.php" class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition block">
+        <h3 class="text-xl font-semibold text-blue-700 mb-2">Appointment Tracking</h3>
+        <p class="text-gray-600">
+            Easily manage patient appointments, reminders, and follow-ups seamlessly.
+        </p>
+    </a>
+
+    <!-- Medical History centered below -->
+    <a href="medicalhistory.php"
+       class="bg-white p-6 rounded-xl shadow-lg hover:shadow-2xl transition block md:col-span-2 mx-auto w-full md:w-1/2">
+        <h3 class="text-xl font-semibold text-blue-700 mb-2">Medical History</h3>
+        <p class="text-gray-600">
+            Quickly access patient’s past treatments, diagnoses, and reports anytime.
+        </p>
+    </a>
+
+</section>
+
+
+</body>
+</html>

@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Management System</title>
+
+    <!-- Import TailwindCSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        /* Custom styles for additional enhancements */
+        .custom-fade-in {
+            animation: fadeIn 1.5s ease-in;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        .hero-bg {
+            background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+        }
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+        }
+    </style>
+</head>
+
+<body class="font-sans text-gray-800">
+
+<!-- Header -->
+<header class="bg-white shadow-lg sticky top-0 z-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center py-4">
+
+            <div class="text-2xl font-bold text-blue-600">MediSys</div>
+
+            <nav class="hidden md:flex space-x-8">
+                <a href="#home" class="text-gray-700 hover:text-blue-600 transition">Home</a>
+                <a href="#features" class="text-gray-700 hover:text-blue-600 transition">Features</a>
+                <a href="#about" class="text-gray-700 hover:text-blue-600 transition">About</a>
+
+                <a href="profile.php"
+                   class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition">
+                   Your Profile
+                </a>
+
+                <a href="logout.php"
+                   class="bg-red-600 text-white px-4 py-2 rounded hover:bg-red-700 transition">
+                   Logout
+                </a>
+
+                <a href="#contact" class="text-gray-700 hover:text-blue-600 transition">Contact</a>
+            </nav>
+
+            <button id="menu-btn" class="md:hidden text-gray-700 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round"
+                          stroke-linejoin="round"
+                          stroke-width="2"
+                          d="M4 6h16M4 12h16M4 18h16">
+                    </path>
+                </svg>
+            </button>
+
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t py-4">
+            <a href="#home" class="block text-gray-700 hover:text-blue-600 py-2">Home</a>
+            <a href="#features" class="block text-gray-700 hover:text-blue-600 py-2">Features</a>
+            <a href="#about" class="block text-gray-700 hover:text-blue-600 py-2">About</a>
+
+            <a href="profile.php"
+               class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition">
+               Your Profile
+            </a>
+
+            <a href="logout.php"
+               class="bg-red-600 text-white px-4 py-2 rounded hover:bg-red-700 transition">
+               Logout
+            </a>
+
+            <a href="#contact" class="block text-gray-700 hover:text-blue-600 py-2">Contact</a>
+        </div>
+    </div>
+</header>
+
+<!-- Hero Section -->
+<section id="home" class="hero-bg text-white py-20 custom-fade-in">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+
+        <h1 class="text-5xl md:text-7xl font-bold mb-6">
+            Manage Healthcare Efficiently
+        </h1>
+
+        <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">
+            Streamline patient records, appointments, billing, and more with our
+            comprehensive hospital management system designed for modern medical facilities.
+        </p>
+
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+            <a href="ai.php">
+                <button class="bg-yellow-400 text-black px-8 py-4 rounded-lg hover:bg-yellow-300 transition font-semibold text-lg">
+                    Get Started
+                </button>
+            </a>
+
+            <button class="border border-white px-8 py-4 rounded-lg hover:bg-white hover:text-blue-600 transition font-semibold text-lg">
+                Learn More
+            </button>
+        </div>
+
+        <div class="mt-10">
+            <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/454751a7-8077-4076-847e-32115196e382.png"
+                 alt="Hospital"
+                 class="w-full max-w-5xl mx-auto rounded-lg shadow-lg">
+        </div>
+
+    </div>
+</section>
+
+<!-- Features Section -->
+<section id="features" class="py-20 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <h2 class="text-4xl font-bold text-center text-gray-800 mb-12">
+            Key Features
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 justify-center">
+
+            <a href="patient1.html" class="bg-white p-8 rounded-lg shadow-md card-hover block">
+                <div class="text-4xl mb-4">PATIENT</div>
+                <h3 class="text-2xl font-semibold mb-4">Patient Management</h3>
+                <p class="text-gray-600">
+                    Track patient history, appointments, and treatments seamlessly.
+                </p>
+            </a>
+
+            <a href="appoint1.html" class="bg-white p-8 rounded-lg shadow-md card-hover block">
+                <div class="text-4xl mb-4">SCHEDULE</div>
+                <h3 class="text-2xl font-semibold mb-4">Appointment Scheduling</h3>
+                <p class="text-gray-600">
+                    Automate bookings, send reminders, and optimize schedules.
+                </p>
+            </a>
+
+        </div>
+    </div>
+</section>
+<div class="mt-12 text-center">
+                <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/ab5881ba-faf1-44f0-9f5d-5b3a538745db.png" alt="Dashboard interface displaying patient records with charts, appointment calendars, and billing summaries on multiple computer monitors in a high-tech office setting" class="w-full max-w-4xl mx-auto rounded-lg shadow-lg" />
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-8 md:mb-0">
+                    <img src="https://storage.googleapis.com/workspace-0f70711f-8b4e-4d94-86f1-2a93ccde5887/image/d929e7d4-8d86-4c31-836c-b1f10bb894cd.png" alt="Group of doctors and nurses collaborating in a bright hospital room with medical charts, laptops, and diagnostic tools, conveying teamwork and innovation" class="w-full rounded-lg shadow-lg" />
+                </div>
+                <div class="md:w-1/2 md:pl-12">
+                    <h2 class="text-4xl font-bold text-gray-800 mb-6">About Our System</h2>
+                    <p class="text-lg text-gray-600 mb-6">Our Hospital Management System is built with cutting-edge technology to empower healthcare providers. It integrates all aspects of hospital operations, from patient intake to discharge, ensuring data security, compliance, and improved patient outcomes.</p>
+                    <p class="text-lg text-gray-600">Trusted by hundreds of hospitals worldwide, it adapts to your needs with customizable modules and real-time analytics.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-blue-600 text-Black">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl font-bold mb-8">Get In Touch</h2>
+            <p class="text-xl mb-12">Ready to transform your hospital operations? Contact us today for a demo or consultation.</p>
+            <form class="max-w-md mx-auto bg-white p-8 rounded-lg shadow-lg">
+                <div class="mb-4">
+                    <input type="text" placeholder="Your Name" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" id="contact-name">
+                </div>
+                <div class="mb-4">
+                    <input type="email" placeholder="Your Email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" id="contact-email">
+                </div>
+                <div class="mb-6">
+                    <textarea placeholder="Your Message" rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" id="contact-message"></textarea>
+                </div>
+                <button type="submit" class="bg-blue-600 text-white px-8 py-3 rounded-lg hover:bg-blue-700 transition font-semibold" id="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p>© 2023 MediSys. All rights reserved. | Built for efficient healthcare management.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for interactivity -->
+    <script>
+        // Mobile menu toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Form submission (simple alert for demo)
+        const submitBtn = document.getElementById('submit-btn');
+        submitBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('contact-name').value;
+            const email = document.getElementById('contact-email').value;
+            const message = document.getElementById('contact-message').value;
+            if (name && email && message) {
+                alert('Thank you for your message! We\'ll get back to you soon.');
+                // Reset form
+                document.getElementById('contact-name').value = '';
+                document.getElementById('contact-email').value = '';
+                document.getElementById('contact-message').value = '';
+            } else {
+                alert('Please fill in all fields.');
+            }
+        });
+
+        // Smooth scrolling for nav links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+
+
+</body>
+</html></content>
+</create_file>
